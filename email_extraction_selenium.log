@@ -1,0 +1,431 @@
+2025-08-21 03:19:53,394 - INFO - Loaded 3784 domains from Domains-List.xlsx
+2025-08-21 03:19:53,394 - INFO - Starting Selenium email extraction for 10 domains
+2025-08-21 03:19:53,406 - INFO - ====== WebDriver manager ======
+2025-08-21 03:19:53,407 - INFO - ====== WebDriver manager ======
+2025-08-21 03:19:54,145 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:19:54,153 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:19:55,164 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:19:55,606 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:19:56,519 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:19:56,533 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:19:58,863 - INFO - WebDriver version 139.0.7258.138 selected
+2025-08-21 03:19:58,869 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.138/win32/chromedriver-win32.zip
+2025-08-21 03:19:58,870 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.138/win32/chromedriver-win32.zip
+2025-08-21 03:19:59,099 - INFO - WebDriver version 139.0.7258.138 selected
+2025-08-21 03:19:59,105 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.138/win32/chromedriver-win32.zip
+2025-08-21 03:19:59,105 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/139.0.7258.138/win32/chromedriver-win32.zip
+2025-08-21 03:20:00,054 - INFO - Driver downloading response is 200
+2025-08-21 03:20:00,270 - INFO - Driver downloading response is 200
+2025-08-21 03:20:15,900 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:16,891 - INFO - Driver has been saved in cache [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138]
+2025-08-21 03:20:18,815 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x101ffc3+65331]
+	GetHandleVerifier [0x0x1020004+65396]
+	(No symbol) [0x0xe13f63]
+	(No symbol) [0x0xe4e03b]
+	(No symbol) [0x0xe4d059]
+	(No symbol) [0x0xe48651]
+	(No symbol) [0x0xe432f9]
+	(No symbol) [0x0xe8cfc2]
+	(No symbol) [0x0xe8c8da]
+	(No symbol) [0x0xe812d6]
+	(No symbol) [0x0xe50910]
+	(No symbol) [0x0xe51784]
+	GetHandleVerifier [0x0x12638b3+2439203]
+	GetHandleVerifier [0x0x125eae2+2419282]
+	GetHandleVerifier [0x0x104712a+225434]
+	GetHandleVerifier [0x0x1036e08+159096]
+	GetHandleVerifier [0x0x103dd5d+187597]
+	GetHandleVerifier [0x0x1027ad8+96840]
+	GetHandleVerifier [0x0x1027c62+97234]
+	GetHandleVerifier [0x0x101277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:18,817 - INFO - ====== WebDriver manager ======
+2025-08-21 03:20:19,433 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:20,302 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:21,327 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:20:23,140 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x101ffc3+65331]
+	GetHandleVerifier [0x0x1020004+65396]
+	(No symbol) [0x0xe13f63]
+	(No symbol) [0x0xe4e03b]
+	(No symbol) [0x0xe4d059]
+	(No symbol) [0x0xe48651]
+	(No symbol) [0x0xe432f9]
+	(No symbol) [0x0xe8cfc2]
+	(No symbol) [0x0xe8c8da]
+	(No symbol) [0x0xe812d6]
+	(No symbol) [0x0xe50910]
+	(No symbol) [0x0xe51784]
+	GetHandleVerifier [0x0x12638b3+2439203]
+	GetHandleVerifier [0x0x125eae2+2419282]
+	GetHandleVerifier [0x0x104712a+225434]
+	GetHandleVerifier [0x0x1036e08+159096]
+	GetHandleVerifier [0x0x103dd5d+187597]
+	GetHandleVerifier [0x0x1027ad8+96840]
+	GetHandleVerifier [0x0x1027c62+97234]
+	GetHandleVerifier [0x0x101277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:23,142 - INFO - ====== WebDriver manager ======
+2025-08-21 03:20:23,766 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:24,611 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:25,639 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:20:27,482 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x101ffc3+65331]
+	GetHandleVerifier [0x0x1020004+65396]
+	(No symbol) [0x0xe13f63]
+	(No symbol) [0x0xe4e03b]
+	(No symbol) [0x0xe4d059]
+	(No symbol) [0x0xe48651]
+	(No symbol) [0x0xe432f9]
+	(No symbol) [0x0xe8cfc2]
+	(No symbol) [0x0xe8c8da]
+	(No symbol) [0x0xe812d6]
+	(No symbol) [0x0xe50910]
+	(No symbol) [0x0xe51784]
+	GetHandleVerifier [0x0x12638b3+2439203]
+	GetHandleVerifier [0x0x125eae2+2419282]
+	GetHandleVerifier [0x0x104712a+225434]
+	GetHandleVerifier [0x0x1036e08+159096]
+	GetHandleVerifier [0x0x103dd5d+187597]
+	GetHandleVerifier [0x0x1027ad8+96840]
+	GetHandleVerifier [0x0x1027c62+97234]
+	GetHandleVerifier [0x0x101277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:27,485 - INFO - ====== WebDriver manager ======
+2025-08-21 03:20:28,106 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:28,983 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:29,847 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:20:31,722 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x101ffc3+65331]
+	GetHandleVerifier [0x0x1020004+65396]
+	(No symbol) [0x0xe13f63]
+	(No symbol) [0x0xe4e03b]
+	(No symbol) [0x0xe4d059]
+	(No symbol) [0x0xe48651]
+	(No symbol) [0x0xe432f9]
+	(No symbol) [0x0xe8cfc2]
+	(No symbol) [0x0xe8c8da]
+	(No symbol) [0x0xe812d6]
+	(No symbol) [0x0xe50910]
+	(No symbol) [0x0xe51784]
+	GetHandleVerifier [0x0x12638b3+2439203]
+	GetHandleVerifier [0x0x125eae2+2419282]
+	GetHandleVerifier [0x0x104712a+225434]
+	GetHandleVerifier [0x0x1036e08+159096]
+	GetHandleVerifier [0x0x103dd5d+187597]
+	GetHandleVerifier [0x0x1027ad8+96840]
+	GetHandleVerifier [0x0x1027c62+97234]
+	GetHandleVerifier [0x0x101277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:31,723 - INFO - ====== WebDriver manager ======
+2025-08-21 03:20:32,342 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:32,643 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:33,462 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:33,796 - INFO - Driver has been saved in cache [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138]
+2025-08-21 03:20:34,357 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:20:35,694 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0xa4ffc3+65331]
+	GetHandleVerifier [0x0xa50004+65396]
+	(No symbol) [0x0x843f63]
+	(No symbol) [0x0x87e03b]
+	(No symbol) [0x0x87d059]
+	(No symbol) [0x0x878651]
+	(No symbol) [0x0x8732f9]
+	(No symbol) [0x0x8bcfc2]
+	(No symbol) [0x0x8bc8da]
+	(No symbol) [0x0x8b12d6]
+	(No symbol) [0x0x880910]
+	(No symbol) [0x0x881784]
+	GetHandleVerifier [0x0xc938b3+2439203]
+	GetHandleVerifier [0x0xc8eae2+2419282]
+	GetHandleVerifier [0x0xa7712a+225434]
+	GetHandleVerifier [0x0xa66e08+159096]
+	GetHandleVerifier [0x0xa6dd5d+187597]
+	GetHandleVerifier [0x0xa57ad8+96840]
+	GetHandleVerifier [0x0xa57c62+97234]
+	GetHandleVerifier [0x0xa4277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:35,695 - INFO - ====== WebDriver manager ======
+2025-08-21 03:20:36,143 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0xa4ffc3+65331]
+	GetHandleVerifier [0x0xa50004+65396]
+	(No symbol) [0x0x843f63]
+	(No symbol) [0x0x87e03b]
+	(No symbol) [0x0x87d059]
+	(No symbol) [0x0x878651]
+	(No symbol) [0x0x8732f9]
+	(No symbol) [0x0x8bcfc2]
+	(No symbol) [0x0x8bc8da]
+	(No symbol) [0x0x8b12d6]
+	(No symbol) [0x0x880910]
+	(No symbol) [0x0x881784]
+	GetHandleVerifier [0x0xc938b3+2439203]
+	GetHandleVerifier [0x0xc8eae2+2419282]
+	GetHandleVerifier [0x0xa7712a+225434]
+	GetHandleVerifier [0x0xa66e08+159096]
+	GetHandleVerifier [0x0xa6dd5d+187597]
+	GetHandleVerifier [0x0xa57ad8+96840]
+	GetHandleVerifier [0x0xa57c62+97234]
+	GetHandleVerifier [0x0xa4277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:36,148 - INFO - ====== WebDriver manager ======
+2025-08-21 03:20:36,353 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:36,778 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:37,509 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:37,691 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:38,577 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:20:39,041 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:20:40,378 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0xa4ffc3+65331]
+	GetHandleVerifier [0x0xa50004+65396]
+	(No symbol) [0x0x843f63]
+	(No symbol) [0x0x87e03b]
+	(No symbol) [0x0x87d059]
+	(No symbol) [0x0x878651]
+	(No symbol) [0x0x8732f9]
+	(No symbol) [0x0x8bcfc2]
+	(No symbol) [0x0x8bc8da]
+	(No symbol) [0x0x8b12d6]
+	(No symbol) [0x0x880910]
+	(No symbol) [0x0x881784]
+	GetHandleVerifier [0x0xc938b3+2439203]
+	GetHandleVerifier [0x0xc8eae2+2419282]
+	GetHandleVerifier [0x0xa7712a+225434]
+	GetHandleVerifier [0x0xa66e08+159096]
+	GetHandleVerifier [0x0xa6dd5d+187597]
+	GetHandleVerifier [0x0xa57ad8+96840]
+	GetHandleVerifier [0x0xa57c62+97234]
+	GetHandleVerifier [0x0xa4277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:40,380 - INFO - ====== WebDriver manager ======
+2025-08-21 03:20:40,794 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0xa4ffc3+65331]
+	GetHandleVerifier [0x0xa50004+65396]
+	(No symbol) [0x0x843f63]
+	(No symbol) [0x0x87e03b]
+	(No symbol) [0x0x87d059]
+	(No symbol) [0x0x878651]
+	(No symbol) [0x0x8732f9]
+	(No symbol) [0x0x8bcfc2]
+	(No symbol) [0x0x8bc8da]
+	(No symbol) [0x0x8b12d6]
+	(No symbol) [0x0x880910]
+	(No symbol) [0x0x881784]
+	GetHandleVerifier [0x0xc938b3+2439203]
+	GetHandleVerifier [0x0xc8eae2+2419282]
+	GetHandleVerifier [0x0xa7712a+225434]
+	GetHandleVerifier [0x0xa66e08+159096]
+	GetHandleVerifier [0x0xa6dd5d+187597]
+	GetHandleVerifier [0x0xa57ad8+96840]
+	GetHandleVerifier [0x0xa57c62+97234]
+	GetHandleVerifier [0x0xa4277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:40,796 - INFO - ====== WebDriver manager ======
+2025-08-21 03:20:41,009 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:41,422 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:41,917 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:42,310 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:20:42,787 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:20:43,337 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:20:44,545 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0xa4ffc3+65331]
+	GetHandleVerifier [0x0xa50004+65396]
+	(No symbol) [0x0x843f63]
+	(No symbol) [0x0x87e03b]
+	(No symbol) [0x0x87d059]
+	(No symbol) [0x0x878651]
+	(No symbol) [0x0x8732f9]
+	(No symbol) [0x0x8bcfc2]
+	(No symbol) [0x0x8bc8da]
+	(No symbol) [0x0x8b12d6]
+	(No symbol) [0x0x880910]
+	(No symbol) [0x0x881784]
+	GetHandleVerifier [0x0xc938b3+2439203]
+	GetHandleVerifier [0x0xc8eae2+2419282]
+	GetHandleVerifier [0x0xa7712a+225434]
+	GetHandleVerifier [0x0xa66e08+159096]
+	GetHandleVerifier [0x0xa6dd5d+187597]
+	GetHandleVerifier [0x0xa57ad8+96840]
+	GetHandleVerifier [0x0xa57c62+97234]
+	GetHandleVerifier [0x0xa4277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:45,177 - ERROR - Failed to create Chrome driver: Message: session not created: This version of ChromeDriver only supports Chrome version 139
+Current browser version is 103.0.5060.114 with binary path C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chrome.exe; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0xa4ffc3+65331]
+	GetHandleVerifier [0x0xa50004+65396]
+	(No symbol) [0x0x843f63]
+	(No symbol) [0x0x87e03b]
+	(No symbol) [0x0x87d059]
+	(No symbol) [0x0x878651]
+	(No symbol) [0x0x8732f9]
+	(No symbol) [0x0x8bcfc2]
+	(No symbol) [0x0x8bc8da]
+	(No symbol) [0x0x8b12d6]
+	(No symbol) [0x0x880910]
+	(No symbol) [0x0x881784]
+	GetHandleVerifier [0x0xc938b3+2439203]
+	GetHandleVerifier [0x0xc8eae2+2419282]
+	GetHandleVerifier [0x0xa7712a+225434]
+	GetHandleVerifier [0x0xa66e08+159096]
+	GetHandleVerifier [0x0xa6dd5d+187597]
+	GetHandleVerifier [0x0xa57ad8+96840]
+	GetHandleVerifier [0x0xa57c62+97234]
+	GetHandleVerifier [0x0xa4277a+9962]
+	BaseThreadInitThunk [0x0x76f6fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x770b82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x770b827e+238]
+
+2025-08-21 03:20:45,228 - INFO - Selenium email extraction completed. Results saved to extracted_emails_selenium.csv and extracted_emails_selenium.xlsx
+2025-08-21 03:23:08,384 - INFO - Loaded 3784 domains from Domains-List.xlsx
+2025-08-21 03:23:08,385 - INFO - Starting Selenium email extraction for 10 domains
+2025-08-21 03:23:08,387 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:08,387 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:09,065 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:09,065 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:10,904 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:10,921 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:12,781 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:13,370 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:14,148 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:14,148 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:14,745 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:14,746 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:14,784 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:15,373 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:16,640 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:17,218 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:18,469 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:19,318 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:19,852 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:19,852 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:20,528 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:20,610 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:20,610 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:21,216 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:22,379 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:23,049 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:24,216 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:24,982 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:25,631 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:25,633 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:26,280 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:26,281 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:26,298 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:26,950 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:28,177 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:29,153 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:29,948 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:31,005 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:31,280 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:31,281 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:31,928 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:32,328 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:32,329 - INFO - ====== WebDriver manager ======
+2025-08-21 03:23:32,965 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:34,418 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:34,463 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 03:23:36,313 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:36,876 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 03:23:37,572 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:38,302 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 03:23:38,329 - INFO - Selenium email extraction completed. Results saved to extracted_emails_selenium.csv and extracted_emails_selenium.xlsx
+2025-08-21 04:42:30,683 - INFO - Loaded 3784 domains from Domains-List.xlsx
+2025-08-21 04:42:30,684 - INFO - Starting Selenium email extraction for 10 domains
+2025-08-21 04:42:30,685 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:30,686 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:31,332 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:31,332 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:33,175 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:33,191 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:35,364 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:36,001 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:37,182 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:42:37,183 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:37,374 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:42:37,374 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:37,805 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:38,017 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:39,689 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:40,897 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:41,962 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:42,302 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:42:42,304 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:42,873 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:44,163 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:45,538 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:42:45,540 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:46,049 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:46,130 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:48,251 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:48,594 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:49,618 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:42:49,618 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:50,196 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:50,325 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:51,711 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:51,727 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:42:51,728 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:52,301 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:53,193 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:54,206 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:54,588 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:42:54,588 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:55,152 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:56,363 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:56,540 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:57,881 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:42:57,881 - INFO - ====== WebDriver manager ======
+2025-08-21 04:42:58,238 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:42:58,501 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:42:59,570 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:43:00,207 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-21 04:43:02,595 - INFO - Driver [C:\Users\Administrator\.wdm\drivers\chromedriver\win64\139.0.7258.138\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-21 04:43:03,948 - ERROR - Failed to create Chrome driver: Remote end closed connection without response
+2025-08-21 04:43:03,959 - INFO - Selenium email extraction completed. Results saved to extracted_emails_selenium.csv and extracted_emails_selenium.xlsx
